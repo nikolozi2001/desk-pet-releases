@@ -6,35 +6,33 @@
 
 დუდუ ან ბუბუ შენს სამუშაო მაგიდაზე ცხოვრობს. აირჩიე პერსონაჟი, მაუსით გადაიყვანე ეკრანის სასურველ კუთხეში და ერთად იმუშავეთ ან უყურეთ YouTube-ს. შესვენებისას შეგიძლია აჭამო, მოეფერო ან ეთამაშო.
 
-## ჩამოტვირთვა · v1.0.1
+## ჩამოტვირთვა · v1.0.2
 
 | სისტემა | ფაილი |
 | --- | --- |
-| **Windows 10 / 11** (x64) | [desk-pet-1.0.1-setup.exe](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.1/desk-pet-1.0.1-setup.exe) |
-| **macOS** (Apple Silicon: M1 და უფრო ახალი) | [Desk-Pet-1.0.1-arm64.dmg](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.1/Desk-Pet-1.0.1-arm64.dmg) |
+| **Windows 10 / 11** (x64) | [desk-pet-1.0.2-setup.exe](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.2/desk-pet-1.0.2-setup.exe) |
+| **macOS** (Apple Silicon: M1 და უფრო ახალი) | [Desk-Pet-1.0.2-arm64.dmg](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.2/Desk-Pet-1.0.2-arm64.dmg) |
 
 ქართული და English · [ყველა ვერსია](https://github.com/nikolozi2001/desk-pet-releases/releases)
 
-### რა არის ახალი 1.0.1-ში
+### რა არის ახალი 1.0.2-ში
 
-- ☕ **სტუმრად მოსვლა:** ფოკუსის ბოლომდე მიყვანის შემდეგ მეორე პერსონაჟი სტუმრად მოდის და შესვენების დასაწყისში რამდენიმე წამით ერთად სვამენ ჩაის.
-- 💻 ფოკუსის დროს დუდუ და ბუბუ ლეპტოპთან სხედან.
-- 💬 შეხსენება ერთ ადგილას ჩანს: პერსონაჟის ბუშტში, თუ ის ეკრანზეა, ან სისტემურ შეტყობინებაში, თუ დამალულია.
-- 🍎 პირველად Mac-ისთვისაც.
+- 🔄 **ავტომატური განახლება:** Desk Pet თავად ამოწმებს ახალ ვერსიას. Windows-ზე ის ფონურ რეჟიმში ჩამოიტვირთება და აპის დახურვისას დაყენდება. Mac-ზე Desk Pet გეტყვის, რომ ახალი ვერსია გამოვიდა. ხელით შემოწმება მენიუდან შეგიძლია: **„განახლების შემოწმება“**.
+- ⚠️ 1.0.0-ში და 1.0.1-ში ეს ფუნქცია ჯერ არ იყო, ამიტომ 1.0.2 ერთხელ ხელით დააყენე.
 
 ## დაყენება
 
 ### Windows
 
-1. გაუშვი `desk-pet-1.0.1-setup.exe`. ინსტალერი ხელმოუწერელია, ამიტომ თუ Windows გამოიტანს „Windows protected your PC“, დააჭირე **More info → Run anyway**.
-2. **განახლებისას** ჯერ დახურე ძველი Desk Pet: მარჯვენა კლიკი ხატულაზე საათთან → **Quit**. პერსონაჟი, მონეტები და შეხსენებები შენარჩუნდება.
+1. გაუშვი `desk-pet-1.0.2-setup.exe`. ინსტალერი ხელმოუწერელია, ამიტომ თუ Windows გამოიტანს „Windows protected your PC“, დააჭირე **More info → Run anyway**.
+2. **განახლება:** 1.0.2-დან Desk Pet ახალ ვერსიას თავად ჩამოტვირთავს და აპის დახურვისას დააყენებს. ძველი ვერსიიდან ხელით გადასვლისას ჯერ დახურე Desk Pet: მარჯვენა კლიკი ხატულაზე საათთან → **Quit**. პერსონაჟი, მონეტები და შეხსენებები შენარჩუნდება.
 
 ### macOS
 
 1. გახსენი `.dmg` და გადაიტანე **Desk Pet** საქაღალდეში **Applications**.
 2. აპი Apple-ის მიერ შემოწმებული (notarized) არ არის, ამიტომ პირველ გახსნაზე macOS მას დაბლოკავს. გადადი **System Settings → Privacy & Security**, ჩამოდი ქვემოთ და დააჭირე **Open Anyway**. ეს ერთხელ არის საჭირო.
 3. აკრეფით მონეტების შესაგროვებლად macOS Accessibility-ის ნებართვას ითხოვს. აპი მხოლოდ დაჭერების რაოდენობას ითვლის.
-4. **განახლებისას** ჯერ დახურე ძველი Desk Pet მენიუს ზოლიდან (**Quit**) და მერე ჩაანაცვლე Applications-ში.
+4. **განახლება:** როცა ახალი ვერსია გამოვა, Desk Pet გეტყვის. ჩამოტვირთე, დახურე ძველი Desk Pet მენიუს ზოლიდან (**Quit**) და ჩაანაცვლე Applications-ში.
 
 ## პირველი გაშვება
 
@@ -76,35 +74,33 @@
 
 Dudu or Bubu lives on your desktop. Pick a companion, drag it to any corner of the screen, and work or watch YouTube together. On breaks you can feed it, pet it or play with it.
 
-## Download · v1.0.1
+## Download · v1.0.2
 
 | System | File |
 | --- | --- |
-| **Windows 10 / 11** (x64) | [desk-pet-1.0.1-setup.exe](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.1/desk-pet-1.0.1-setup.exe) |
-| **macOS** (Apple Silicon: M1 or newer) | [Desk-Pet-1.0.1-arm64.dmg](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.1/Desk-Pet-1.0.1-arm64.dmg) |
+| **Windows 10 / 11** (x64) | [desk-pet-1.0.2-setup.exe](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.2/desk-pet-1.0.2-setup.exe) |
+| **macOS** (Apple Silicon: M1 or newer) | [Desk-Pet-1.0.2-arm64.dmg](https://github.com/nikolozi2001/desk-pet-releases/releases/download/v1.0.2/Desk-Pet-1.0.2-arm64.dmg) |
 
 Georgian and English · [All versions](https://github.com/nikolozi2001/desk-pet-releases/releases)
 
-### What's new in 1.0.1
+### What's new in 1.0.2
 
-- ☕ **A visit for coffee:** when you finish a focus session, the other character drops by and they drink tea together for a few seconds as the break starts.
-- 💻 Dudu and Bubu sit at their laptops while you focus.
-- 💬 A reminder shows up in one place: in the pet's speech bubble when it's on screen, or as a system notification when it's hidden.
-- 🍎 Now for Mac too.
+- 🔄 **Automatic updates:** Desk Pet checks for new versions on its own. On Windows the update downloads in the background and installs when you quit the app. On a Mac, Desk Pet tells you a new version is out. To check by hand, choose **"Check for updates"** in the menu.
+- ⚠️ Versions 1.0.0 and 1.0.1 can't do this yet, so install 1.0.2 by hand once.
 
 ## Installing
 
 ### Windows
 
-1. Run `desk-pet-1.0.1-setup.exe`. The installer isn't signed, so if Windows says "Windows protected your PC", choose **More info → Run anyway**.
-2. **To update**, quit the old Desk Pet first: right-click its icon next to the clock → **Quit**. Your pet, coins and reminders are kept.
+1. Run `desk-pet-1.0.2-setup.exe`. The installer isn't signed, so if Windows says "Windows protected your PC", choose **More info → Run anyway**.
+2. **Updating:** from 1.0.2 on, Desk Pet downloads new versions itself and installs them when you quit the app. When updating by hand from an older version, quit Desk Pet first: right-click its icon next to the clock → **Quit**. Your pet, coins and reminders are kept.
 
 ### macOS
 
 1. Open the `.dmg` and drag **Desk Pet** into **Applications**.
 2. The app isn't notarized by Apple, so macOS blocks it the first time. Go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**. You only need to do this once.
 3. To earn coins while typing, macOS asks for Accessibility permission. The app only counts key presses.
-4. **To update**, quit the old Desk Pet from the menu bar (**Quit**) first, then replace it in Applications.
+4. **Updating:** Desk Pet tells you when a new version is out. Download it, quit the old Desk Pet from the menu bar (**Quit**), then replace it in Applications.
 
 ## First launch
 
